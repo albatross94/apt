@@ -20,7 +20,7 @@ const auth = require('./lib/auth');
 
 const API_ROUTES = { '/api/trades': 'trades', '/api/gongsi/years': 'gongsi/years', '/api/gongsi/units': 'gongsi/units', '/api/geocode': 'geocode', '/api/landuse': 'landuse', '/api/aptinfo': 'aptinfo', '/api/aptdetail': 'aptdetail', '/api/aptfee': 'aptfee', '/api/hospital': 'hospital', '/api/school': 'school', '/api/config': 'config' };
 const AUTH_KINDS = ['login', 'logout', 'me'];   // /api/auth?kind=… (Vercel에서는 api/auth.js 한 함수)
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 
 http.createServer(async (req, res) => {
   const u = new URL(req.url, 'http://localhost');
